@@ -1,33 +1,38 @@
-# Network Traffic Analysis with Wireshark & tcpdump
+# Cybersecurity & IT Lab Portfolio
 
-**Focus:** Packet inspection, troubleshooting, and network visibility
+**Leonardo Gomado** | Cybersecurity student | Northern Virginia Community College (NOVA)
 
-## Objective
+**Associate degree in Cybersecurity — expected Spring 2027**
 
-Use packet capture tools to observe how hosts communicate and practice interpreting network traffic as part of troubleshooting and security investigation.
+Welcome! This portfolio highlights hands-on college labs in **networking, cybersecurity, Linux, Windows Server, and troubleshooting**. Projects were completed or studied in educational lab environments rather than production systems.
 
-## Lab activities
+## Featured projects
 
-- Captured and inspected network traffic using **Wireshark**.
-- Worked with **tcpdump** captures in a virtual firewall/security lab.
-- Compared traffic observed during ordinary connectivity tests and more intensive scanning activity.
-- Examined network and transport-layer information to support troubleshooting.
+| Project | Tools and skills | Details |
+|---|---|---|
+| **pfSense Firewall, VLANs & DMZ Segmentation** | pfSense, 802.1Q, VLANs, firewall rules | [View project](projects/01-pfsense-vlans-dmz/README.md) |
+| **DMZ Vulnerability Assessment** | Nmap, Nessus, vulnerability review, remediation | [View project](projects/02-dmz-vulnerability-assessment/README.md) |
+| **Windows Server & Active Directory** | AD DS, Group Policy, DNS, DHCP, Windows Firewall | [View project](projects/03-windows-server-active-directory/README.md) |
+| **Linux Administration & Automation** | Ubuntu, permissions, user management, cron, systemd | [View project](projects/04-linux-administration-automation/README.md) |
+| **VPN & Secure Remote Access** | pfSense, IPsec, IKE, NAT-T, OpenVPN | [View project](projects/05-vpn-remote-access/README.md) |
+| **Network Traffic Analysis** | Wireshark, tcpdump, packet inspection | [View project](projects/06-traffic-analysis/README.md) |
 
-## Skills practiced
+## Technical skills
 
-- Identifying source and destination addresses and relevant protocols
-- Applying capture and display filters to narrow results
-- Relating packet observations to firewall behavior and service accessibility
-- Documenting observations using captures and screenshots
+- **Networking:** TCP/IP, VLANs, 802.1Q trunking, routing, DNS, DHCP, subnetting
+- **Security:** pfSense firewall policies, DMZ segmentation, Nmap, Nessus, vulnerability assessment
+- **Systems:** Windows Server, Active Directory, Group Policy, Linux/Ubuntu administration
+- **Diagnostics:** Wireshark, tcpdump, network troubleshooting, security documentation
+- **Remote access:** IPsec, VPN firewall rules, OpenVPN lab concepts
 
-## Evidence to add
+## Explore the evidence
 
-- [ ] Redacted Wireshark capture screenshots
-- [ ] A sample packet walkthrough explaining addresses, ports, and flags
-- [ ] Sanitized display filters and notes from the lab
+The [DMZ Vulnerability Assessment](projects/02-dmz-vulnerability-assessment/README.md) includes real screenshots from a simulated training lab (Nmap open ports and Nessus scan results). Other project pages describe the lab scope and identify additional evidence to add later.
 
-## Tools
+## About this portfolio
 
-`Wireshark` · `tcpdump` · `TCP/IP` · `Packet analysis` · `Network troubleshooting`
+I am studying cybersecurity at NOVA and building toward entry-level positions and internships in **IT support, networking, cybersecurity, and data center operations**.
 
-> Do not upload real workplace packet captures or traffic containing personal information or credentials.
+> **Accuracy and privacy:** Project write-ups describe academic labs and learning activities. They do not claim production deployments, independent exploitation of vulnerabilities, or ownership of employer infrastructure. No VPN credentials, private keys, real workplace traffic, or private network exports are included.
+
+[Portfolio upload guidance](START_HERE.md) · [Safety checklist](SECURITY_CHECKLIST.md)
